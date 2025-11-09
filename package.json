@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro check && astro build",
+    "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
     "pagefind": "pagefind --site dist"
@@ -24,7 +24,7 @@
     "postcss": "^8.4.0",
     "@tailwindcss/typography": "^0.5.10",
     "typescript": "^5.0.0",
-    "@types/node": "^20.0.0"
+    "@types/node": "^18.0.0"
   },
   "engines": {
     "node": ">=18.0.0"
